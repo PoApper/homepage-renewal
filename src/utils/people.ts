@@ -12,6 +12,7 @@ const senior = [
   { githubId: 'BlueHorn07', tag: ['K8s_Lover', 'opensource_contributor'] },
   { githubId: 'hyojeongyunn', tag: [''] },
   { githubId: 'hegelty', tag: [''] },
+  { githubId: 'NewestAF', tag: [''] },
 ]
 
 export default {
